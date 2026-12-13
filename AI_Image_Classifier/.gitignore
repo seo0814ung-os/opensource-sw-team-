@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Model/cache and generated output
+.cache/
+huggingface/
+results.csv
+
+# IDE
+.vscode/
+.idea/
