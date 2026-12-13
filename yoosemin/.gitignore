@@ -1,0 +1,7 @@
+
+# Python 임시 파일
+__pycache__/
+*.py[cod]
+
+# VS Code 개인 설정
+.vscode/
